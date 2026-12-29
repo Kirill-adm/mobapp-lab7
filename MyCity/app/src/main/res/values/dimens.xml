@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="padding_tiny">4dp</dimen>
+    <dimen name="padding_small">8dp</dimen>
+    <dimen name="padding_medium">16dp</dimen>
+    <dimen name="padding_large">24dp</dimen>
+    <dimen name="grid_spacing">12dp</dimen>
+    <dimen name="card_corner">16dp</dimen>
+    <dimen name="category_min_width">220dp</dimen>
+    <dimen name="place_min_width">280dp</dimen>
+    <dimen name="category_icon_circle">48dp</dimen>
+    <dimen name="place_photo_height">150dp</dimen>
+    <dimen name="details_photo_height">220dp</dimen>
+    <dimen name="photo_icon_size">56dp</dimen>
+    <dimen name="favorite_button_size">36dp</dimen>
+    <dimen name="rating_icon_size">18dp</dimen>
+    <dimen name="detail_breakpoint">720dp</dimen>
+</resources>

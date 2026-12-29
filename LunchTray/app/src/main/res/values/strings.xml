@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lunch Tray</string>
+    <string name="lunch_tray_title">Lunch Tray</string>
+    <string name="start_description">Соберите обед из основного блюда, гарнира и напитка. Каждый шаг — отдельный экран, заказ хранится до самого чека.</string>
+    <string name="start_headline">Соберите обед</string>
+    <string name="start_order">Начать заказ</string>
+    <string name="choose_entree">Выберите основное блюдо</string>
+    <string name="choose_side_dish">Выберите гарнир</string>
+    <string name="choose_accompaniment">Выберите соус</string>
+    <string name="checkout">Чек</string>
+    <string name="entree_label">Основное блюдо</string>
+    <string name="side_dish_label">Гарнир</string>
+    <string name="accompaniment_label">Соус</string>
+    <string name="your_order">Ваш заказ</string>
+    <string name="total_label">Итого</string>
+    <string name="cancel">Отмена</string>
+    <string name="next">Далее</string>
+    <string name="send">Отправить</string>
+    <string name="back_button">Назад</string>
+    <string name="order_sent">Заказ отправлен</string>
+
+    <string name="entree_salmon">Лосось на гриле</string>
+    <string name="entree_chicken_soup">Куриный суп</string>
+    <string name="entree_veg_bowl">Вегетарианский боул</string>
+
+    <string name="side_rice">Рис с овощами</string>
+    <string name="side_mashed_potatoes">Картофельное пюре</string>
+    <string name="side_salad">Салат из свежих овощей</string>
+
+    <string name="accompaniment_ketchup">Кетчуп</string>
+    <string name="accompaniment_mayo">Майонез</string>
+    <string name="accompaniment_chili">Соус чили</string>
+</resources>

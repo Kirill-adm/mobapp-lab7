@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Мой город</string>
+    <string name="categories_title">Мой город</string>
+    <string name="categories_headline">Куда пойти?</string>
+    <string name="categories_subtitle">Пять категорий, по четыре места в каждой. Выберите категорию, чтобы увидеть подборку.</string>
+    <string name="place_details_title">О месте</string>
+    <string name="back_button">Назад</string>
+
+    <string name="category_restaurants">Рестораны</string>
+    <string name="category_parks">Парки</string>
+    <string name="category_coffee">Кофейни</string>
+    <string name="category_cinemas">Кинотеатры</string>
+    <string name="category_malls">Торговые центры</string>
+
+    <string name="places_count">Мест: %1$d</string>
+    <string name="rating_value">%1$.1f</string>
+    <string name="reviews_count">%1$d отзывов</string>
+    <string name="address_label">Адрес</string>
+    <string name="hours_label">Часы работы</string>
+    <string name="about_label">Описание</string>
+    <string name="favorite_description">Избранное</string>
+    <string name="favorite_add">В избранное</string>
+    <string name="favorite_remove">В избранном</string>
+    <string name="category_not_found">Категория не найдена</string>
+    <string name="place_not_found">Место не найдено</string>
+</resources>

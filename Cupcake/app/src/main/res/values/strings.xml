@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cupcake</string>
+    <string name="order_cupcakes">Заказать кексы</string>
+    <string name="order_cupcakes_description">Выберите количество, чтобы начать заказ</string>
+    <string name="one_cupcake">Один кекс</string>
+    <string name="six_cupcakes">Шесть кексов</string>
+    <string name="twelve_cupcakes">Двенадцать кексов</string>
+    <string name="choose_flavor">Выберите вкус</string>
+    <string name="choose_pickup_date">Выберите дату получения</string>
+    <string name="order_summary">Оформление заказа</string>
+    <string name="vanilla">Ваниль</string>
+    <string name="chocolate">Шоколад</string>
+    <string name="red_velvet">Красный бархат</string>
+    <string name="birthday_cake">Праздничный</string>
+    <string name="subtotal_price">Итого: %1$s</string>
+    <string name="cancel">Отмена</string>
+    <string name="next">Далее</string>
+    <string name="send">Отправить</string>
+    <string name="back_button">Назад</string>
+    <string name="your_order">Ваш заказ</string>
+    <string name="order_details">Количество: %1$d\nВкус: %2$s\nДата получения: %3$s\nИтого: %4$s</string>
+    <string name="new_cupcake_order">Новый заказ кексов</string>
+</resources>

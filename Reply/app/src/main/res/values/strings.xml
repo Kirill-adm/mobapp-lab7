@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Reply</string>
+    <string name="logo">REPLY</string>
+    <string name="tab_inbox">Входящие</string>
+    <string name="tab_sent">Отправленные</string>
+    <string name="tab_drafts">Черновики</string>
+    <string name="tab_spam">Спам</string>
+    <string name="profile">Профиль</string>
+    <string name="navigation_back">Назад</string>
+    <string name="navigation_drawer">Меню навигации</string>
+    <string name="navigation_rail">Панель навигации</string>
+    <string name="bottom_navigation">Нижняя навигация</string>
+    <string name="details_screen">Экран письма</string>
+    <string name="reply">Ответить</string>
+    <string name="reply_all">Ответить всем</string>
+    <string name="continue_composing">Продолжить письмо</string>
+    <string name="move_to_inbox">В «Входящие»</string>
+    <string name="delete">Удалить</string>
+
+    <string name="subject_package">Посылка отправлена</string>
+    <string name="body_package">Ваш заказ уже в пути и будет доставлен в течение двух дней. Отследить посылку можно по ссылке в письме.</string>
+
+    <string name="subject_mask">Кукурузная маска в пути</string>
+    <string name="body_mask">Спасибо за заказ! Мы отправили кукурузную маску сегодня утром, курьер свяжется с вами перед доставкой.</string>
+
+    <string name="subject_call">Давайте созвонимся</string>
+    <string name="body_call">Привет! Есть пара вопросов по проекту. Сможете подключиться к созвону завтра в 11:00?</string>
+
+    <string name="subject_photos">Фото с выходных</string>
+    <string name="body_photos">Наконец разобрал фотографии с поездки. Получилось почти две сотни кадров — отправляю самые удачные.</string>
+
+    <string name="subject_lunch">Обед в четверг</string>
+    <string name="body_lunch">Собираемся в четверг в 13:00 в той же кофейне. Присоединяйтесь, если получится!</string>
+
+    <string name="subject_friday">Re: Планы на пятницу</string>
+    <string name="body_friday">Да, пятница подходит. Бронирую столик на 19:00, подтверждение придёт на почту.</string>
+
+    <string name="subject_report">Отчёт за квартал</string>
+    <string name="body_report">Добрый день! Направляю отчёт за квартал. Основные показатели выросли на 12 %, детали — во вложении.</string>
+
+    <string name="subject_vacation">Черновик: отпуск</string>
+    <string name="body_vacation">Черновик заявления на отпуск с 12 по 26 число. Осталось согласовать даты с руководителем.</string>
+
+    <string name="subject_prize">Вы выиграли приз</string>
+    <string name="body_prize">Поздравляем! Для получения приза перейдите по ссылке и укажите данные банковской карты. Это письмо не от сервиса, котором вы пользуетесь.</string>
+</resources>
